@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Помочь — Фонд «Рядом»</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script><script src="backend.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/Icon.png" alt="" > Рядом</a>
+      <button type="button" class="header__toggle" aria-expanded="false" aria-controls="navigation" aria-label="Открыть меню">☰</button>
+      <nav id="navigation" class="header__nav" aria-label="Главное меню">
+        <ul><li><a href="index.html">Главная</a></li><li><a href="programs.html">Программы</a></li><li><a href="about.html">О фонде</a></li><li><a href="help.html" aria-current="page">Помочь</a></li></ul>
+        <a class="button" href="help.html#feedback">Стать волонтёром →</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main"><section class="page-heading"><div class="container"><h1>Как помочь фонду</h1><p>Стать волонтёром, передать вещи или предложить сотрудничество.</p></div></section>
+    <section class="container content-section"><h2>Выберите способ помочь</h2><div class="program-grid"><article class="card card_left"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/communities/first.png" alt="" ><h3>Стать волонтёром</h3><p>Напишите, сколько времени готовы уделять и какие задачи вам подходят.</p><a href="#feedback" data-topic="1">Связаться с фондом →</a></article><article class="card card_left"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/communities/second.png" alt="" ><h3>Передать вещи</h3><p>Уточните, какие вещи нужны фонду сейчас, и договоритесь о передаче.</p><a href="#feedback" data-topic="2">Связаться с фондом →</a></article><article class="card card_left"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/communities/third.png" alt="" ><h3>Стать партнёром</h3><p>Предложите площадку для встреч, материалы или совместную инициативу.</p><a href="#feedback" data-topic="3">Связаться с фондом →</a></article></div></section>
+    <div class="container content-section"><p>Поля со звёздочкой обязательны. Вводите вымышленные данные. <a href="privacy.html" target="_blank" rel="noopener">Политика конфиденциальности</a> · <a href="privacy.html" download="privacy.html">Скачать</a>. <a href="account.html">Личный кабинет</a>.</p>
+      <p id="backend-info" role="status"></p><div class="forms-grid">
+      <section class="card card_left" id="feedback"><h2>Обратная связь</h2><form class="form" method="post" action="/api/feedback"><div class="form__field"><label for="f-name">Имя *</label><input id="f-name" name="name" type="text" required autocomplete="name"></div><div class="form__field"><label for="f-email">Email *</label><input id="f-email" name="email" type="email" required autocomplete="email"></div><div class="form__field"><label for="f-subject">Тема *</label><select id="f-subject" name="subject" required><option value="">Выберите тему</option><option value="1">Волонтёрство</option><option value="2">Передача вещей</option><option value="3">Сотрудничество</option><option value="4">Другое</option></select></div><div class="form__field"><label for="f-message">Сообщение *</label><textarea id="f-message" name="message" rows="5" minlength="10" maxlength="3000" required></textarea></div><div class="form__field"><label for="f-rating">Оценка (по желанию)</label><select id="f-rating" name="rating"><option value="">Без оценки</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div><div class="form__check"><input id="f-privacy" type="checkbox" name="privacy" required><label for="f-privacy">Согласен на обработку данных *</label></div><button class="button" type="submit">Отправить</button><p class="form__status" role="status"></p></form></section>
+      <div class="forms-grid__account">
+      <section class="card card_left" id="registration"><h2>Регистрация</h2><form class="form" method="post" action="/api/register"><div class="form__field"><label for="r-username">Имя пользователя *</label><input id="r-username" name="username" type="text" required minlength="3" autocomplete="username"></div><div class="form__field"><label for="r-email">Email *</label><input id="r-email" name="email" type="email" required autocomplete="email"></div><div class="form__field"><label for="r-password">Пароль *</label><input id="r-password" name="password" type="password" required minlength="8" autocomplete="new-password"></div><div class="form__field"><label for="r-password_confirm">Подтверждение пароля *</label><input id="r-password_confirm" name="password_confirm" type="password" required autocomplete="new-password"></div><div class="form__check"><input id="r-terms" type="checkbox" name="terms" required><label for="r-terms">Принимаю условия учебной регистрации *</label></div><button class="button" type="submit">Зарегистрироваться</button><p class="form__status" role="status"></p></form></section>
+      <section class="card card_left" id="login"><h2>Вход</h2><form class="form" method="post" action="/api/login"><div class="form__field"><label for="l-email">Email *</label><input id="l-email" name="email" type="email" required autocomplete="username"></div><div class="form__field"><label for="l-password">Пароль *</label><input id="l-password" name="password" type="password" required autocomplete="current-password"></div><div class="form__check"><input id="l-remember" type="checkbox" name="remember" ><label for="l-remember">Запомнить меня</label></div><button class="button" type="submit">Войти</button><p class="form__status" role="status"></p></form></section>
+      </div></div>
+    </div>
+    <section class="container content-section" id="contacts"><h2>Контакты</h2><address>Учебный адрес: Москва, ул. Тверская, 13</address><iframe class="map" src="https://www.google.com/maps?q=Moscow%2C%20Tverskaya%2013&amp;output=embed" title="Карта учебного адреса фонда" loading="lazy" allowfullscreen></iframe></section></main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div><a class="brand" href="index.html"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/Icon.png" alt="" > Рядом</a><p>Благотворительный фонд «Рядом»<br>Учебный проект</p></div>
+      <nav aria-label="Разделы сайта"><h2>Фонд</h2><ul><li><a href="index.html">Главная</a></li><li><a href="programs.html">Программы</a></li><li><a href="about.html">О фонде</a></li><li><a href="help.html">Помочь</a></li></ul></nav>
+      <nav aria-label="Как связаться"><h2>Связаться</h2><ul><li><a href="help.html#feedback">Обратная связь</a></li><li><a href="help.html#contacts">Контакты</a></li><li><a href="help.html#login">Вход</a></li></ul></nav>
+      <div><h2>Дизайн</h2><p><a href="https://www.figma.com/community/file/1222060007934600841/minimal-landing-page-design-website-home-page-design-agency-website-ui-design">Шаблон Nexcent</a><br>Мунтасир Биллах</p></div>
+    </div>
+  </footer>
+</body>
+</html>

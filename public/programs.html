@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Программы — Фонд «Рядом»</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script><script src="backend.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/Icon.png" alt="" > Рядом</a>
+      <button type="button" class="header__toggle" aria-expanded="false" aria-controls="navigation" aria-label="Открыть меню">☰</button>
+      <nav id="navigation" class="header__nav" aria-label="Главное меню">
+        <ul><li><a href="index.html">Главная</a></li><li><a href="programs.html" aria-current="page">Программы</a></li><li><a href="about.html">О фонде</a></li><li><a href="help.html">Помочь</a></li></ul>
+        <a class="button" href="help.html#feedback">Стать волонтёром →</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main"><section class="page-heading"><div class="container"><h1>Программы фонда</h1><p>Три направления. Выберите, каким делом вы хотите помочь.</p></div></section>
+    
+    <div class="container content-section">
+      <form id="program-search" class="form" method="post" action="/api/session"><div class="form__field"><label for="program-query">Поиск по названию и описанию</label><input id="program-query" name="query" type="search" minlength="2" maxlength="100" placeholder="Например, наставник"></div><button class="button" type="submit">Найти</button><p class="form__status" role="status"></p></form>
+      <p id="program-status" role="status">Загружаем программы…</p>
+      <div id="live-programs"></div>
+      <section id="basket" class="card card_left">
+        <h2>Выбранные программы</h2>
+        <p>До входа список хранится в браузере. После входа он привязывается к аккаунту.</p>
+        <ul class="data-list" id="basket-items"></ul>
+        <p id="basket-total"></p><p id="basket-status" role="status"></p>
+      </section>
+    </div>
+<section class="container content-section"><h2>График работы программ</h2><div class="table-wrap" tabindex="0" role="region" aria-label="Расписание программ"><table><caption>Пример еженедельного расписания</caption><thead><tr><th scope="col">Программа</th><th scope="col">День</th><th scope="col">Время</th></tr></thead><tbody><tr><th scope="row">Семейная гостиная</th><td>Среда</td><td>16:00–18:00</td></tr><tr><th scope="row">Клуб общения</th><td>Пятница</td><td>14:00–16:00</td></tr><tr><th scope="row">Тёплый склад</th><td>Суббота</td><td>11:00–15:00</td></tr></tbody></table></div></section><section class="callout"><div class="container"><h2>Давайте поможем вместе</h2><a class="button" href="help.html">Как помочь →</a></div></section></main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div><a class="brand" href="index.html"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/Icon.png" alt="" > Рядом</a><p>Благотворительный фонд «Рядом»<br>Учебный проект</p></div>
+      <nav aria-label="Разделы сайта"><h2>Фонд</h2><ul><li><a href="index.html">Главная</a></li><li><a href="programs.html">Программы</a></li><li><a href="about.html">О фонде</a></li><li><a href="help.html">Помочь</a></li></ul></nav>
+      <nav aria-label="Как связаться"><h2>Связаться</h2><ul><li><a href="help.html#feedback">Обратная связь</a></li><li><a href="help.html#contacts">Контакты</a></li><li><a href="help.html#login">Вход</a></li></ul></nav>
+      <div><h2>Дизайн</h2><p><a href="https://www.figma.com/community/file/1222060007934600841/minimal-landing-page-design-website-home-page-design-agency-website-ui-design">Шаблон Nexcent</a><br>Мунтасир Биллах</p></div>
+    </div>
+  </footer>
+</body>
+</html>

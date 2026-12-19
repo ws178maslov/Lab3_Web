@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Главная — Фонд «Рядом»</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/Icon.png" alt="" > Рядом</a>
+      <button type="button" class="header__toggle" aria-expanded="false" aria-controls="navigation" aria-label="Открыть меню">☰</button>
+      <nav id="navigation" class="header__nav" aria-label="Главное меню">
+        <ul><li><a href="index.html" aria-current="page">Главная</a></li><li><a href="programs.html">Программы</a></li><li><a href="about.html">О фонде</a></li><li><a href="help.html">Помочь</a></li></ul>
+        <a class="button" href="help.html#feedback">Стать волонтёром →</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy" aria-live="polite"><h1>Большие перемены <span>начинаются рядом</span></h1><p>Помогаем детям, пожилым людям и семьям в трудной ситуации.</p><a class="button" href="help.html">Помочь</a></div>
+        <img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/hero.png" alt="Иллюстрация работы над общим проектом" class="hero__image" width="391" height="407">
+      </div>
+      <div class="hero__dots" role="group" aria-label="Слайды"><button type="button" data-slide="0" aria-label="О фонде" aria-pressed="true"></button><button type="button" data-slide="1" aria-label="Программы" aria-pressed="false"></button><button type="button" data-slide="2" aria-label="Волонтёрство" aria-pressed="false"></button></div>
+    </section>
+    <section class="container partners"><h2>Наши партнёры</h2><p>Фонды и инициативы, с которыми мы развиваем помощь</p>
+      <ul class="partners__logos" aria-label="Условные логотипы партнёров"><li><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/clients/logo1.png" alt="Партнёр 1" width="48" height="48"></li><li><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/clients/logo2.png" alt="Партнёр 2" width="48" height="48"></li><li><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/clients/logo3.png" alt="Партнёр 3" width="48" height="48"></li><li><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/clients/logo4.png" alt="Партнёр 4" width="48" height="48"></li><li><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/clients/logo5.png" alt="Партнёр 5" width="48" height="48"></li><li><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/clients/logo6.png" alt="Партнёр 6" width="48" height="48"></li><li><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/clients/logo7.png" alt="Партнёр 7" width="48" height="48"></li></ul>
+    </section>
+    <section class="container directions"><h2>Объединяем людей,<br>которые хотят помочь</h2><p>Три направления работы фонда</p>
+      <div class="card-row"><article class="card"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/communities/first.png" alt="" ><h3><a href="programs.html#group-1">Помощь детям</a></h3><p>Поддерживаем детей и семьи в трудной жизненной ситуации.</p></article><article class="card"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/communities/second.png" alt="" ><h3><a href="programs.html#group-2">Забота о старших</a></h3><p>Помогаем пожилым людям с бытовыми делами и общением.</p></article><article class="card"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/communities/third.png" alt="" ><h3><a href="programs.html#group-3">Адресная помощь</a></h3><p>Собираем и передаём необходимое тем, кто оказался в беде.</p></article></div>
+    </section>
+    <section class="container split"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/samesection/first.png" alt="" loading=lazy><div><h2>Как работает адресная помощь</h2><p>Координатор уточняет потребности семьи, волонтёры собирают вещи, а команда фонда передаёт их лично. Так помощь оказывается именно там, где она нужна.</p><a class="button" href="about.html">О фонде</a></div></section>
+    <section class="impact"><div class="container impact__inner"><div><h2>Помогаем тем, <span>кто живёт рядом</span></h2><p>Показатели фонда в учебном примере</p></div><ul class="impact__metrics"><li><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/stats/first.png" alt="" ><div><strong>240</strong>семей</div></li><li><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/stats/second.png" alt="" ><div><strong>86</strong>волонтёров</div></li><li><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/stats/third.png" alt="" ><div><strong>320</strong>наборов помощи</div></li><li><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/stats/fourth.png" alt="" ><div><strong>18</strong>поездок</div></li></ul></div></section>
+    <section class="container split"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/samesection/second.png" alt="" loading=lazy><div><h2>Волонтёрство начинается с одного шага</h2><p>Выберите направление и расскажите, чем готовы помочь. Координатор предложит задачу, которую можно выполнить в удобное время.</p><a class="button" href="help.html#feedback">Стать волонтёром</a></div></section>
+    <section class="partner-feature">
+      <div class="container split">
+        <img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/marketing/first.png" alt="" loading="lazy">
+        <div><h2>Как партнёры помогают фонду</h2><p>Одни предоставляют площадки для встреч, другие собирают вещи или помогают с доставкой. Координаторы фонда связывают предложения партнёров с текущими запросами семей.</p><a href="help.html#feedback">Предложить сотрудничество →</a></div>
+      </div>
+    </section>
+    <section class="container stories"><h2>Что можно сделать уже сейчас</h2><p>Выберите направление и посмотрите, как принять участие.</p><div class="stories__grid"><article class="story"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/marketing/first.png" alt="" loading=lazy><div class="story__body"><h3>Помощь детям</h3><a href="programs.html#group-1">Подробнее →</a></div></article><article class="story"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/marketing/second.png" alt="" loading=lazy><div class="story__body"><h3>Забота о старших</h3><a href="programs.html#group-2">Подробнее →</a></div></article><article class="story"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/marketing/third.png" alt="" loading=lazy><div class="story__body"><h3>Адресная помощь</h3><a href="programs.html#group-3">Подробнее →</a></div></article></div></section>
+    <section class="callout"><div class="container"><h2>Давайте поможем вместе</h2><a class="button" href="help.html">Как помочь →</a></div></section></main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div><a class="brand" href="index.html"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/Icon.png" alt="" > Рядом</a><p>Благотворительный фонд «Рядом»<br>Учебный проект</p></div>
+      <nav aria-label="Разделы сайта"><h2>Фонд</h2><ul><li><a href="index.html">Главная</a></li><li><a href="programs.html">Программы</a></li><li><a href="about.html">О фонде</a></li><li><a href="help.html">Помочь</a></li></ul></nav>
+      <nav aria-label="Как связаться"><h2>Связаться</h2><ul><li><a href="help.html#feedback">Обратная связь</a></li><li><a href="help.html#contacts">Контакты</a></li><li><a href="help.html#login">Вход</a></li></ul></nav>
+      <div><h2>Дизайн</h2><p><a href="https://www.figma.com/community/file/1222060007934600841/minimal-landing-page-design-website-home-page-design-agency-website-ui-design">Шаблон Nexcent</a><br>Мунтасир Биллах</p></div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Личный кабинет — Фонд «Рядом»</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script><script src="backend.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/Icon.png" alt="" > Рядом</a>
+      <button type="button" class="header__toggle" aria-expanded="false" aria-controls="navigation" aria-label="Открыть меню">☰</button>
+      <nav id="navigation" class="header__nav" aria-label="Главное меню">
+        <ul><li><a href="index.html">Главная</a></li><li><a href="programs.html">Программы</a></li><li><a href="about.html">О фонде</a></li><li><a href="help.html">Помочь</a></li></ul>
+        <a class="button" href="help.html#feedback">Стать волонтёром →</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main"><section class="page-heading"><div class="container"><h1>Личный кабинет</h1></div></section>
+<div class="container content-section">
+  <p id="page-status" role="status"></p>
+  <p id="account-guest" hidden>Чтобы открыть кабинет, <a href="help.html#login">войдите в аккаунт</a>.</p>
+  <div id="account-content" hidden>
+    <p id="last-login"></p>
+    <p><a href="programs.html#basket">Выбранные программы</a> · <a href="help.html#feedback">Новое обращение</a> <a id="admin-link" hidden href="admin.html">· Администрирование</a></p>
+    <div class="forms-grid">
+      <section class="card card_left"><h2>Профиль</h2><form id="profile-form" class="form" method="post" action="/api/session"><div class="form__field"><label for="profile-name">Имя</label><input id="profile-name" name="name" type="text" required minlength="3" maxlength="80" autocomplete="name"></div><div class="form__field"><label for="profile-email">Электронная почта</label><input id="profile-email" name="email" type="email" required maxlength="254" autocomplete="email"></div><button class="button" type="submit">Сохранить</button><p class="form__status" role="status"></p></form></section>
+      <section class="card card_left"><h2>Смена пароля</h2><form id="password-form" class="form" method="post" action="/api/session"><div class="form__field"><label for="pwd-old">Текущий пароль</label><input id="pwd-old" name="old_password" type="password" required autocomplete="current-password"></div><div class="form__field"><label for="pwd-new">Новый пароль</label><input id="pwd-new" name="password" type="password" required minlength="8" maxlength="72" autocomplete="new-password"></div><div class="form__field"><label for="pwd-confirm">Подтвердите пароль</label><input id="pwd-confirm" name="password_confirm" type="password" required minlength="8" maxlength="72" autocomplete="new-password"></div><button class="button" type="submit">Изменить пароль</button><p class="form__status" role="status"></p></form></section>
+      <section class="card card_left"><h2>Мои обращения</h2><ul id="feedback-list"></ul></section>
+      <section class="card card_left"><h2>Журнал действий</h2><ul id="action-list"></ul></section>
+      <section class="card card_left"><h2>Недавние запросы</h2><ul id="search-list"></ul></section>
+      <section class="card card_left"><h2>Просмотренные программы</h2><ul id="view-list"></ul></section>
+    </div>
+    <form id="logout-form" class="form" method="post" action="/api/session"><button class="button" type="submit">Выйти</button><p class="form__status" role="status"></p></form>
+  </div>
+</div></main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div><a class="brand" href="index.html"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/Icon.png" alt="" > Рядом</a><p>Благотворительный фонд «Рядом»<br>Учебный проект</p></div>
+      <nav aria-label="Разделы сайта"><h2>Фонд</h2><ul><li><a href="index.html">Главная</a></li><li><a href="programs.html">Программы</a></li><li><a href="about.html">О фонде</a></li><li><a href="help.html">Помочь</a></li></ul></nav>
+      <nav aria-label="Как связаться"><h2>Связаться</h2><ul><li><a href="help.html#feedback">Обратная связь</a></li><li><a href="help.html#contacts">Контакты</a></li><li><a href="help.html#login">Вход</a></li></ul></nav>
+      <div><h2>Дизайн</h2><p><a href="https://www.figma.com/community/file/1222060007934600841/minimal-landing-page-design-website-home-page-design-agency-website-ui-design">Шаблон Nexcent</a><br>Мунтасир Биллах</p></div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Администрирование — Фонд «Рядом»</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script><script src="backend.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/Icon.png" alt="" > Рядом</a>
+      <button type="button" class="header__toggle" aria-expanded="false" aria-controls="navigation" aria-label="Открыть меню">☰</button>
+      <nav id="navigation" class="header__nav" aria-label="Главное меню">
+        <ul><li><a href="index.html">Главная</a></li><li><a href="programs.html">Программы</a></li><li><a href="about.html">О фонде</a></li><li><a href="help.html">Помочь</a></li></ul>
+        <a class="button" href="help.html#feedback">Стать волонтёром →</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main"><section class="page-heading"><div class="container"><h1>Администрирование</h1></div></section>
+<div class="container content-section">
+  <p id="page-status" role="status"></p>
+  <div id="admin-content" hidden>
+    <section class="card card_left"><h2>Редактор программ</h2><form id="admin-program" class="form" method="post" action="/api/session"><input type="hidden" name="id"><div class="form__field"><label for="admin-category">Категория</label><select name="category_id" id="admin-category" required></select></div><div class="form__field"><label for="admin-name">Название</label><input id="admin-name" name="name" type="text" required maxlength="120"></div><div class="form__field"><label for="admin-short">Краткое описание</label><textarea id="admin-short" name="short_description" rows="4" required maxlength="500"></textarea></div><div class="form__field"><label for="admin-description">Описание</label><textarea id="admin-description" name="description" rows="4" required maxlength="5000"></textarea></div><div class="form__field"><label for="admin-price">Стоимость, ₽</label><input id="admin-price" name="price" type="number" required min="0" max="99999999.99" step="0.01" value="0"></div><label><input type="checkbox" name="available" checked> Показывать в каталоге</label><button type="reset">Новая программа</button><button class="button" type="submit">Сохранить</button><p class="form__status" role="status"></p></form></section>
+    <section class="content-section"><h2>Программы</h2><label for="admin-sort">Сортировка</label>
+      <select id="admin-sort"><option value="recent">Сначала новые</option><option value="name">По названию</option><option value="price">По цене</option><option value="category">По категории</option></select>
+      <ul class="data-list" id="admin-programs"></ul>
+    </section>
+    <section class="content-section"><h2>Пользователи</h2><ul class="data-list" id="admin-users"></ul></section>
+    <section class="content-section"><h2>Обращения</h2><ul class="data-list" id="admin-feedback"></ul></section>
+  </div>
+</div></main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div><a class="brand" href="index.html"><img src="https://raw.githubusercontent.com/devxsameer/figma-landing-page/main/resources/Icon.png" alt="" > Рядом</a><p>Благотворительный фонд «Рядом»<br>Учебный проект</p></div>
+      <nav aria-label="Разделы сайта"><h2>Фонд</h2><ul><li><a href="index.html">Главная</a></li><li><a href="programs.html">Программы</a></li><li><a href="about.html">О фонде</a></li><li><a href="help.html">Помочь</a></li></ul></nav>
+      <nav aria-label="Как связаться"><h2>Связаться</h2><ul><li><a href="help.html#feedback">Обратная связь</a></li><li><a href="help.html#contacts">Контакты</a></li><li><a href="help.html#login">Вход</a></li></ul></nav>
+      <div><h2>Дизайн</h2><p><a href="https://www.figma.com/community/file/1222060007934600841/minimal-landing-page-design-website-home-page-design-agency-website-ui-design">Шаблон Nexcent</a><br>Мунтасир Биллах</p></div>
+    </div>
+  </footer>
+</body>
+</html>
